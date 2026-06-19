@@ -1,0 +1,39 @@
+{
+  "name": "Bar Extras",
+  "description": "Extra bar widgets extracted from ii-eve: sports scoreboard, power menu, bluetooth devices, and keyboard layout. Expressive/normal style is selected automatically from bar settings.",
+  "version": "1.0.0",
+  "author": "djOB2EOTWQW1",
+  "icon": "widgets",
+  "contributes": {
+    "barComponents": [
+      {
+        "identifier": "sports",
+        "title": "Sports",
+        "icon": "sports_soccer",
+        "component": "src/SportsBar.qml",
+        "verticalQml": "src/SportsBarVertical.qml"
+      },
+      {
+        "identifier": "power",
+        "title": "Power",
+        "icon": "power_settings_new",
+        "component": "src/PowerBar.qml",
+        "verticalQml": "src/PowerBarVertical.qml"
+      },
+      {
+        "identifier": "bluetooth_devices",
+        "title": "Bluetooth devices",
+        "icon": "bluetooth",
+        "component": "src/BluetoothBar.qml",
+        "verticalQml": "src/BluetoothBarVertical.qml"
+      },
+      {
+        "identifier": "keyboard_layout",
+        "title": "Keyboard layout",
+        "icon": "keyboard",
+        "component": "src/KeyboardBar.qml",
+        "verticalQml": "src/KeyboardBarVertical.qml"
+      }
+    ]
+  }
+}
